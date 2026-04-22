@@ -1,0 +1,3 @@
+git branching at its core
+i do not know bash scripting yet
+
